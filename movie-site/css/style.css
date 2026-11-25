@@ -1,0 +1,80 @@
+                            /* ===== כל האתר ===== */
+
+body {
+    font-family: "Rubik", Arial, sans-serif;
+    background-color: #141414;
+    color: #e5e5e5;
+    line-height: 1.6;
+}        
+
+h1 {
+    color: #184cf5;
+    font-size: 36px;
+    font-family: "Varela Round", Arial, sans-serif;
+}
+
+h2 {
+    font-family: "Secular One", Arial, sans-serif;
+}
+
+nav a.active {
+    color: #f5c518;
+}
+
+nav a:hover {
+    color: #f5c518;
+}
+
+
+                            /* ===== כותרת עליונה ===== */
+header {
+    background-color: #000000;
+}
+
+header img {
+    width: 180px;
+}
+nav a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+nav {
+    color: #555555;
+}
+.movie h2 {
+    color: #e6f518;
+    font-size: 24px;
+}
+.movie span {
+    color: #9a9a9a;
+    font-weight: bold;
+}
+.movie a {
+    color: #1839f5;
+}
+.movie img {
+    width: 200px;
+}
+                            /* ===== עמוד אודות ===== */                  
+.about img {
+    width: 200px;
+}
+.about h2 span {
+    color: #f54118;
+}
+                            /* ===== כותרת תחתונה ===== */
+footer {
+    background-color: #000000;
+    color: #9a9a9a;
+    text-align: center;
+    font-size: 14px;
+}
+footer a {
+    color: #ffffff;
+}
+
+footer span {
+    color: #f51818;
+    font-weight: bold;
+}
