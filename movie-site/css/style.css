@@ -78,3 +78,16 @@ footer span {
     color: #f51818;
     font-weight: bold;
 }
+.movie {
+    background-color: #252525;
+    border: 1px solid #3a3a3a;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    padding: 8px;
+    margin-bottom: 20px;
+}
+.movie:hover {
+    background-color: #28251b;
+    border-color: #f5c518;
+    box-shadow: 0 8px 20px rgba(245, 197, 24, 0.22);
+}
