@@ -1,0 +1,112 @@
+                            /* ===== כל האתר ===== */
+
+body {
+    font-family: "Rubik", Arial, sans-serif;
+    background-color: #141414;
+    color: #e5e5e5;
+    line-height: 1.6;
+}        
+
+h1 {
+    color: #184cf5;
+    font-size: 36px;
+    font-family: "Varela Round", Arial, sans-serif;
+}
+
+h2 {
+    font-family: "Secular One", Arial, sans-serif;
+}
+
+nav a.active {
+    color: #f5c518;
+}
+
+nav a:hover {
+    color: #f5c518;
+}
+
+
+                            /* ===== כותרת עליונה ===== */
+header {
+    background-color: #000000;
+    background-image: url("../images/cinema-banner.svg");
+    background-position: center;
+    background-size: cover;
+    padding: 12px;
+    border-bottom: 2px solid #f5c518;
+}
+
+header img {
+    width: 180px;
+}
+nav a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+nav {
+    color: #555555;
+}
+.movie h2 {
+    color: #e6f518;
+    font-size: 24px;
+}
+.movie span {
+    color: #9a9a9a;
+    font-weight: bold;
+}
+.movie a {
+    color: #1839f5;
+}
+.movie img {
+    width: 200px;
+    border: 2px solid #f5c518;
+    border-radius: 8px;
+}
+
+.movie {
+    background-color: #252525;
+    border: 1px solid #3a3a3a;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    padding: 8px;
+    margin-bottom: 20px;
+}
+                            /* ===== עמוד אודות ===== */                  
+.about img {
+    width: 200px;
+    border: 3px solid #f5c518;
+    border-radius: 50%;
+    box-shadow: 0 4px 14px rgba(245, 197, 24, 0.25);
+}
+.about h2 span {
+    color: #f54118;
+}
+                            /* ===== כותרת תחתונה ===== */
+footer {
+    background-color: #000000;
+    color: #9a9a9a;
+    text-align: center;
+    font-size: 14px;
+}
+footer a {
+    color: #ffffff;
+}
+
+footer span {
+    color: #f51818;
+    font-weight: bold;
+}
+.movie {
+    background-color: #252525;
+    border: 1px solid #3a3a3a;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    padding: 8px;
+    margin-bottom: 20px;
+}
+.movie:hover {
+    background-color: #28251b;
+    border-color: #f5c518;
+    box-shadow: 0 8px 20px rgba(245, 197, 24, 0.22);
+}
